@@ -1,0 +1,11 @@
+.gradle/
+build/
+.idea/
+*.iml
+bin/
+out/
+.git/
+.gitignore
+.gitattributes
+Dockerfile
+docker-compose.yml
